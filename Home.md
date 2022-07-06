@@ -4,4 +4,7 @@ Here you can find pages on various aspects of the game, if you feel that a certa
 Contents of this wiki:
 
 * ### [Installation instructions](https://github.com/CrusaderSVK287/Spider-Solitaire/wiki/Instalation) 
-This page goes step by step on how to install the application and required runtime
+This page goes step by step on how to install the application and the required runtime
+
+* ### [Features preview](https://github.com/CrusaderSVK287/Spider-Solitaire/wiki/Features)
+This page contains information about the features and UI
