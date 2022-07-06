@@ -39,7 +39,7 @@ The information part is used solely to display the aforementioned information. S
 
 ### Game UI
 In-game, there are 4 main parts of the screen (again, refer to the image below):
-* 1 - The main playing area. This is the part where you spend most of your time playing the game by moving the cards. To move a card (or cards) click on the top-most one you want to move. After that, click on a different column where you want to place them (for further explanation, visit eighter How to play page or an in-game how to play section)
+* 1 - The main playing area. This is the part where you spend most of your time playing the game by moving the cards. To move a card (or cards) click on the top-most one you want to move. After that, click on a different column where you want to place them (for further explanation, visit eighter [How to play](https://github.com/CrusaderSVK287/Spider-Solitaire/wiki/How-to-play) page or an in-game how to play section)
 * 2 - If you want to add a row of cards, you can click on the pile of uncovered cards, and a new row will be dealt
 * 3 - This is the area where assembled suits will be placed
 * 4 - Buttons section for various purposes:
