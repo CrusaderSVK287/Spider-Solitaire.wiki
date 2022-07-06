@@ -8,3 +8,6 @@ This page goes step by step on how to install the application and the required r
 
 * ### [Features preview](https://github.com/CrusaderSVK287/Spider-Solitaire/wiki/Features)
 This page contains information about the features and UI
+
+* ### [How to play](https://github.com/CrusaderSVK287/Spider-Solitaire/wiki/How-to-play)
+This page is a direct copy of the How to play section from the game
