@@ -1,0 +1,2 @@
+# Welcome to the Spider-Solitaire wiki!
+Here you can find pages on various aspects of the game, if you feel that a certain feature is not explained or lacks enough information, feel free to create an issue so I can address it.
