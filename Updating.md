@@ -1,6 +1,6 @@
 # Updating
 ## In-game
-When a new version of the game is released, you can automatically update it via a button from the main menu (below). This button will only show up when a new version is available in the bottom left corner.
+When a new version of the game is released, you can automatically update it via a button from the main menu (below). This button will only show up when a new version is available in the bottom left corner. (Note: While taking these pictures, I forced the app to think it's a lower version. This functionality was and is not present in 0.1.0!)
 
 ![](https://i.imgur.com/L7NV1vH.png)
 
