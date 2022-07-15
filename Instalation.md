@@ -12,10 +12,10 @@ On the page, select windows and download the runtime for your CPU architecture (
 
 ### Application
 
-After installing the .NET desktop runtime, head over to this repository's [releases](https://github.com/CrusaderSVK287/Spider-Solitaire/releases), go to the latest release, scroll down to assets and download Spider-Solitaire-vx.x.x.zip
+After installing the .NET desktop runtime, head over to this repository's [releases](https://github.com/CrusaderSVK287/Spider-Solitaire/releases), go to the latest release, scroll down to assets and download Spider-Solitaire-With-Updater-vx.x.x.zip. You can also download the version without the updater. However, when a new version is released, you will need to download it manually in order to update. Because of this, it is advised to download the package with an updater included. Or you can visit its [repository](https://github.com/CrusaderSVK287/Spider-Solitaire-Updater) and download it yourself / browse the code.
 
-![](https://i.imgur.com/wca52QP.png)
+![](https://i.imgur.com/ZnvRNir.png)
 
-That's it. Now you can extract the .zip file and open SpiderSolitaire.exe (Note: the settings and statistics files will be generated once you start the application
+That's it. Now you can extract the .zip file and open SpiderSolitaire.exe (Note: This is an old picture without the updater, hence why there are not as many files as you'll have. The principle is the same however so there is no need to update it)
 
 ![](https://i.imgur.com/ZcFGaLI.png)
