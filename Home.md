@@ -11,3 +11,6 @@ This page contains information about the features and UI
 
 * ### [How to play](https://github.com/CrusaderSVK287/Spider-Solitaire/wiki/How-to-play)
 This page is a direct copy of the How to play section from the game
+
+* ### [Updating](https://github.com/CrusaderSVK287/Spider-Solitaire/wiki/Updating)
+This page explains how the auto-updater works if you choose to use it
