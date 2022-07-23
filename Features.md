@@ -8,7 +8,7 @@
 * Save an unfinished game for later
 * Tweak some aspects of the game to your preferences
 ### Randomized decks
-All decks, be it 1 or 4 suits are generated randomly. Each generation is checked via some rules to assure a more solvable game. However, since they are after all generated randomly, not every game is solvable! 1 suit games are almost always solvable, and 2 suit games are solvable about half the time. (I don't play 4 suits so I have no idea about that).
+All decks, be it 1 or 4 suits are generated randomly. Each generation is checked via some rules to assure a more solvable game. However, since they are after all generated randomly, not every game is solvable! 1 suit games are almost always solvable, and 2 suit games are solvable about 75%. (I don't play 4 suits so I have no idea about that).
 ### Suits
 You can play games that include 1 suit with spades, 2 suits with spades, and hearts
 ### Hint
