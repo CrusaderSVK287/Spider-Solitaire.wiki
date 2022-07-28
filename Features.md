@@ -51,13 +51,16 @@ In-game, there are 4 main parts of the screen (again, refer to the image below):
 ![](https://i.imgur.com/j6YkRYT.jpeg)
 
 # Settings
-Currently, there are 4 settings you can change:
+Currently, there are 5 settings you can change:
 * Card size - Is a scale factor at which the cards will be rendered
 * Card spacing - Determines how far apart will the cards be (increase if you play with 4 suits)
 * Play animations - Determines whether or not to play animations, if disabled, animations will be instant
 * Hint mode - see below for an explanation
+* Language - changed the language of the application
 
 ![](https://i.imgur.com/l7dmXaQ.png)
+
+Note: this is an old picture from version 0.1.0, therefore some settings are not present (Language for example). Unless something drastic changes, there is no need to update the picture
 
 ### Hint mode
 Hint mode is a special feature that determines how accessible hints are in the game.
